@@ -1,0 +1,9 @@
+Package: com.andre.carplaysidebarhide
+Name: CarPlay Sidebar Auto-Hide
+Version: 0.1.5
+Architecture: iphoneos-arm64
+Description: Hides the CarPlay sidebar after 7 seconds without interaction and gives its space to the rest of the screen.
+Maintainer: Andre
+Author: Andre
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader (>= 2.2.3), firmware (>= 16.0)

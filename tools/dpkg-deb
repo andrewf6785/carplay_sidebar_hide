@@ -1,0 +1,3 @@
+#!/bin/sh
+# Theos calls this as: dpkg-deb <options> -b <staging dir> <output.deb>
+exec python "$(dirname "$0")/mkdeb.py" "$@"
